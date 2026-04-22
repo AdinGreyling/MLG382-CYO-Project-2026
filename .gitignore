@@ -1,0 +1,17 @@
+venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.DS_Store
+.env
+.idea/
+.vscode/
+
+# Model artifacts — churn pipeline is tracked so Render can run without a training build
+models/*.joblib
+!models/churn_best_pipeline.joblib
+models/*.pkl
+*.log
+
+reports/figures/

@@ -1,0 +1,8 @@
+services:
+  - type: web
+    name: mlg382-churn-dash
+    plan: free
+    runtime: python
+    # buildCommand: deps only; ship models/*.joblib in repo or extend build to fetch CSV + train
+    buildCommand: pip install -r requirements.txt
+    startCommand: gunicorn app.app:server --bind 0.0.0.0:$PORT
