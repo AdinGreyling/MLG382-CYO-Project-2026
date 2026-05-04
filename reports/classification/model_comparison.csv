@@ -1,0 +1,4 @@
+model,f1_churn_positive_holdout,macro_f1_holdout
+RandomForest,0.6275,0.721
+DecisionTree,0.6228,0.7212
+XGBoost,0.594,0.7337

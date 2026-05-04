@@ -1,0 +1,16 @@
+{
+  "best_model": "RandomForest",
+  "best_f1_churn_positive_holdout": 0.6275,
+  "target_column": "Churn",
+  "dataset_path": "C:\\Users\\ading\\OneDrive\\Desktop\\CYO MLG 382\\data\\raw\\WA_Fn-UseC_-Telco-Customer-Churn.csv",
+  "class_labels": [
+    "No",
+    "Yes"
+  ],
+  "best_model_uses_label_encoding": false,
+  "positive_class_label": "Yes",
+  "hyperparameter_search": {
+    "cv_folds": 5,
+    "randomized_search_iterations": 14
+  }
+}
